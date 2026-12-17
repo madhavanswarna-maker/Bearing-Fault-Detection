@@ -1,0 +1,179 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f6f3ef;
+  color: #292524;
+}
+
+a {
+  text-decoration: none;
+}
+
+.page {
+  min-height: 100vh;
+}
+
+/* ================= HEADER ================= */
+
+.top-header {
+  width: 100%;
+  height: 72px;
+
+  background: #292524;
+  border-bottom: 1px solid #44403c;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 7%;
+}
+
+.logo {
+  font-size: 21px;
+  font-weight: 700;
+  color: #faf7f2;
+}
+
+.top-header nav {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.top-header nav a {
+  color: #d6d3d1;
+  font-size: 15px;
+  font-weight: 500;
+
+  transition: 0.25s ease;
+}
+
+.top-header nav a:hover {
+  color: #d6a85c;
+}
+
+/* ================= COMMON ================= */
+
+.small-title {
+  color: #9a6b2f;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  letter-spacing: 1.2px;
+
+  margin-bottom: 12px;
+}
+
+.page-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.page-heading h1 {
+  font-size: 38px;
+  color: #292524;
+
+  margin-bottom: 12px;
+}
+
+.page-heading p:last-child {
+  color: #78716c;
+
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* ================= BUTTONS ================= */
+
+.primary-button,
+.secondary-button {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  padding: 13px 24px;
+
+  border-radius: 8px;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  transition: 0.25s ease;
+}
+
+.primary-button {
+  background: #6d4c41;
+  color: white;
+}
+
+.primary-button:hover {
+  background: #543a32;
+
+  transform: translateY(-2px);
+
+  box-shadow: 0 8px 20px rgba(84, 58, 50, 0.25);
+}
+
+.secondary-button {
+  background: #ffffff;
+
+  color: #6d4c41;
+
+  border: 1px solid #b9a99c;
+}
+
+.secondary-button:hover {
+  background: #f1e9e3;
+
+  transform: translateY(-2px);
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 800px) {
+
+  .top-header {
+    height: auto;
+
+    padding: 20px 5%;
+
+    flex-direction: column;
+
+    gap: 18px;
+  }
+
+  .top-header nav {
+    gap: 18px;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+  }
+
+  .page-heading h1 {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 500px) {
+
+  .top-header nav {
+    gap: 12px;
+  }
+
+  .top-header nav a {
+    font-size: 13px;
+  }
+
+  .page-heading h1 {
+    font-size: 26px;
+  }
+}
